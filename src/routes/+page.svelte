@@ -75,7 +75,7 @@
       {#each users as user}
         <tr class="border-b border-gray-200 hover:bg-gray-50">
 
-          
+          <!-- ID -->
           <td class="px-6 py-5 text-gray-700">
             {user.id}
           </td>
@@ -95,6 +95,22 @@
             </div>
           </td>
 
+         
+          <td class="px-6 py-5 text-gray-600">
+            {user.role}
+          </td>
+
+      
+          <td class="px-6 py-5 text-gray-600">
+            {user.date}
+          </td>
+
+         
+          <td class="px-6 py-5">
+            <span class={`px-4 py-1 rounded-full text-sm ${user.color}`}>
+              {user.status}
+            </span>
+          </td>
 
         </tr>
       {/each}
